@@ -13,6 +13,6 @@
   },
   "dependencies": {
     "@yunari/renderer-core": "*",
-    "fflate": "0.8.3"
+    "fflate": "0.8.4"
   }
 }
