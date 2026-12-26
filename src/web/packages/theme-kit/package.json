@@ -19,9 +19,9 @@
     "@yunari/theme-package": "*"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "fabric": "7.4.0",
-    "fflate": "0.8.3"
+    "fflate": "0.8.4"
   },
   "//": "This package is consumed as source: Vite and Vitest resolve ./src/index.ts, so there is no build script. It imports no React, no DOM and no Fabric object constructor: the scene it builds is plain Fabric JSON."
 }
